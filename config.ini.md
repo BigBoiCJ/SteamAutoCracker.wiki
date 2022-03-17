@@ -17,7 +17,7 @@ steamapi64 = steam_api64.dll.bak
 
 Hidden and optional configs (not set by default) will be in _italic_
 
-# [Location]
+# [Locations]
 
 ### steam
 The location of your legit steam games. Ends with a /, and contains only /, no backslashes
