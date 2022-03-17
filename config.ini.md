@@ -1,6 +1,21 @@
-Format:
+Example config.ini file:
+```
+[Locations]
+steam = D:/Games/Steam/SteamApps/common/
+pirated = D:/Games/Pirated/
 
-Hidden configs (not set by default) will be in _italic_
+[Preferences]
+crackoption = 0
+crackownedgames = 0
+steamless = 1
+
+[FileNames]
+gameexe = .bak
+steamapi = steam_api.dll.bak
+steamapi64 = steam_api64.dll.bak
+```
+
+Hidden and optional configs (not set by default) will be in _italic_
 
 # [Location]
 
