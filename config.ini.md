@@ -31,7 +31,7 @@ The location of your pirated steam games. Same format as legit steam games.
 
 Example: `pirated = D:/Games/Pirated/`
 
-## [Preferences]
+# [Preferences]
 
 ### crackoption
 * 0 - Crack the game automatically
