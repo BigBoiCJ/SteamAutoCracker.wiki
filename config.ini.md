@@ -94,4 +94,8 @@ This should be set inside `/sac_emu/dlc/config_override.ini` or `/sac_emu/game/c
 * 0 or not specified = use the normal method (`https://store.steampowered.com/dlc/APP_ID/random/ajaxgetfilteredrecommendations/?query&count=10000`)
 * 1 = use the old, v1.1.0 and v1.0.0 method to retrieve DLCs (`https://store.steampowered.com/api/appdetails?appids=APP_ID&filters=basic`)
 
+### SteamlessOptions (added in v1.2.3)
+* not specified = don't use any custom parameter for Steamless
+* parameters (ex: `--quiet --keepbind`) = use those custom parameters for Steamless. More infos [here](https://github.com/atom0s/Steamless/releases/tag/v3.1.0.0).
+
 Other values could be added in the future, and the current values could change to do something else.
