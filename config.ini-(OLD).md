@@ -1,3 +1,12 @@
+# OLD Page
+
+This page was about the old SAC. We're now using SAC GUI.\
+Some information still apply.
+
+---
+---
+---
+
 Example config.ini file:
 ```
 [Locations]
